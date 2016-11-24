@@ -243,4 +243,5 @@ void loop()
      translatedResult="";
   }
   translatedResult="";
-}``
+}
+``
