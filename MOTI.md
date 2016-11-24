@@ -10,3 +10,4 @@ The assignment will involve students building an alarm system using an Arduino b
 * Provide pin re-entry for incorrect pin 
 
 ## Code
+[Code](https://github.com/tumelomakgaka/MOTI_ARDUINO/blob/master/MotionSenseTestFinal.ino)
