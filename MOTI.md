@@ -10,8 +10,7 @@ The assignment will involve students building an alarm system using an Arduino b
 * Provide pin re-entry for incorrect pin 
 
 ## Code
-``
-#include <toneAC.h>
+``#include <toneAC.h>
 #include <IRremote.h>
 #include <LiquidCrystal.h>
 bool armed=false;
@@ -243,5 +242,4 @@ void loop()
      translatedResult="";
   }
   translatedResult="";
-}
-``
+}``
